@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sekolah\\rizal\\DPKProjek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|c:\\sekolah\\rizal\\dpkprojek\\dpkprojek\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|C:\\Sekolah\\rizal\\DPKProjek\\dpkprojek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8275312D-C13D-4844-A57C-B3D8CD8A6052}|DPKProjek\\DPKProjek.csproj|solutionrelative:dpkprojek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 170,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Program.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Program.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Program.cs",
+              "RelativeToolTip": "DPKProjek\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:00:07.735Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form1.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form1.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form1.cs [Design]",
+              "RelativeToolTip": "DPKProjek\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:53:22.779Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form1.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form1.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form1.cs",
+              "RelativeToolTip": "DPKProjek\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:47:34.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form2.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form2.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form2.cs",
+              "RelativeToolTip": "DPKProjek\\Form2.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:41:13.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form3.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form3.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form3.cs",
+              "RelativeToolTip": "DPKProjek\\Form3.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:50:06.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form4.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form4.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form4.cs",
+              "RelativeToolTip": "DPKProjek\\Form4.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:37:18.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form5.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form5.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form5.cs*",
+              "RelativeToolTip": "DPKProjek\\Form5.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:41:43.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form6.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form6.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form6.cs",
+              "RelativeToolTip": "DPKProjek\\Form6.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T04:22:43.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form2.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form2.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form2.cs [Design]",
+              "RelativeToolTip": "DPKProjek\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:52:18.692Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form3.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form3.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form3.cs [Design]",
+              "RelativeToolTip": "DPKProjek\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:14:28.378Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form4.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form4.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form4.cs [Design]",
+              "RelativeToolTip": "DPKProjek\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:31:24.898Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form5.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form5.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form5.cs [Design]*",
+              "RelativeToolTip": "DPKProjek\\Form5.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:39:28.37Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form6.cs",
+              "RelativeDocumentMoniker": "DPKProjek\\Form6.cs",
+              "ToolTip": "C:\\Sekolah\\rizal\\DPKProjek\\DPKProjek\\Form6.cs [Design]",
+              "RelativeToolTip": "DPKProjek\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T04:18:02.279Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

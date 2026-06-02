@@ -1,0 +1,15 @@
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.csproj.AssemblyReference.cache
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.Login.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.Register.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.Properties.Resources.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.csproj.GenerateResource.cache
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.csproj.CoreCompileInputs.cache
+C:\Sekolah\rizal\DPKProjek\DPKProjek\bin\Debug\DPKProjek.exe.config
+C:\Sekolah\rizal\DPKProjek\DPKProjek\bin\Debug\DPKProjek.exe
+C:\Sekolah\rizal\DPKProjek\DPKProjek\bin\Debug\DPKProjek.pdb
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.exe
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.pdb
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.Form3.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.FormMenu.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.Form5.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Debug\DPKProjek.Form6.resources

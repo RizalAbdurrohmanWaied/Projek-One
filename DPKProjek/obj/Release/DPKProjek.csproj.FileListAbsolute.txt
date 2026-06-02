@@ -1,0 +1,6 @@
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Release\DPKProjek.csproj.AssemblyReference.cache
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Release\DPKProjek.Login.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Release\DPKProjek.Register.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Release\DPKProjek.Properties.Resources.resources
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Release\DPKProjek.csproj.GenerateResource.cache
+C:\Sekolah\rizal\DPKProjek\DPKProjek\obj\Release\DPKProjek.csproj.CoreCompileInputs.cache
